@@ -1,6 +1,6 @@
 {
   "source": "scheduled",
-  "fetchedAt": "2026-12-03T08:07:34.709+08:00",
+  "fetchedAt": "2026-12-03T13:09:54.724+08:00",
   "calendar": {
     "id": "feishu.cn_PMFM9NPl98P0etnKzgWwPd@group.calendar.feishu.cn",
     "name": "红色日历",
@@ -94,7 +94,7 @@
     },
     {
       "id": "468ed9f8-e046-421d-97d9-3504236ef100_0",
-      "summary": "AI投放-转化数据说明投放的基本水平。漏斗数据分析研讨",
+      "summary": "AI投放-转化数据说明投放的基本水平。漏斗数据分析研讨及目标对齐",
       "start": "2026-12-03T11:00:00+08:00",
       "end": "2026-12-03T11:30:00+08:00"
     },

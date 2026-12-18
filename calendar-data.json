@@ -1,6 +1,6 @@
 {
   "source": "scheduled",
-  "fetchedAt": "2026-12-18T09:17:08.117+08:00",
+  "fetchedAt": "2026-12-18T14:19:18.648+08:00",
   "calendar": {
     "id": "feishu.cn_PMFM9NPl98P0etnKzgWwPd@group.calendar.feishu.cn",
     "name": "红色日历",
@@ -81,16 +81,10 @@
       "end": "2026-12-18T14:45:00+08:00"
     },
     {
-      "id": "b0543e1a-4607-41c0-abe5-1efbc2bdb66f_0",
-      "summary": "云飞会议-智能npc",
+      "id": "a6bb981d-14f7-4872-a1f6-b9ff63c4e56b_0",
+      "summary": "vpn事宜沟通",
       "start": "2026-12-18T15:00:00+08:00",
       "end": "2026-12-18T15:30:00+08:00"
-    },
-    {
-      "id": "2b279fc8-5e04-4f44-abf9-66b13182c31e_0",
-      "summary": "写研发部部门12月的总结",
-      "start": "2026-12-18T15:45:00+08:00",
-      "end": "2026-12-18T16:15:00+08:00"
     },
     {
       "id": "e4a4fe1f-9c52-46f5-b2ec-1f63017fa08d_0",
